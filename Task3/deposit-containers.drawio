@@ -64,13 +64,13 @@
         <mxCell id="kafka" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Обмен данными&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Apache Kafka&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Заявки, продукты,&lt;br&gt;ставки и счета&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#FFF1D2;strokeColor=#C88928;fontColor=#6C4113;" vertex="1" parent="1">
           <mxGeometry x="1448" y="900" width="204" height="160" as="geometry" />
         </mxCell>
-        <mxCell id="bridge" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Интеграционное приложение&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Java Spring Boot&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Регистрирует заявки, передаёт&lt;br&gt;изменения из АБС&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#09655F;strokeColor=#09655F;fontColor=#FFFFFF;" vertex="1" parent="abs">
+        <mxCell id="bridge" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Интеграционное приложение&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Java Spring Boot&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Принимает заявки и обращения,&lt;br&gt;передаёт изменения и СМС&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#09655F;strokeColor=#09655F;fontColor=#FFFFFF;" vertex="1" parent="abs">
           <mxGeometry x="45" y="335" width="350" height="160" as="geometry" />
         </mxCell>
         <mxCell id="delphi" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Приложение АБС&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Delphi&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Рабочие места отделений&lt;br&gt;и двух бэк-офисов&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#09655F;strokeColor=#09655F;fontColor=#FFFFFF;" vertex="1" parent="abs">
           <mxGeometry x="560" y="335" width="340" height="160" as="geometry" />
         </mxCell>
-        <mxCell id="oracle" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;База АБС&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Oracle / PL-SQL&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Продукты, ставки, счета,&lt;br&gt;заявки и проводки&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=14;strokeWidth=2;fillColor=#09655F;strokeColor=#09655F;fontColor=#FFFFFF;" vertex="1" parent="abs">
+        <mxCell id="oracle" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;База АБС&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Oracle / PL-SQL&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Продукты, ставки, счета, заявки,&lt;br&gt;проводки и события для СМС&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=14;strokeWidth=2;fillColor=#09655F;strokeColor=#09655F;fontColor=#FFFFFF;" vertex="1" parent="abs">
           <mxGeometry x="45" y="585" width="350" height="160" as="geometry" />
         </mxCell>
         <mxCell id="agent-new" edge="1" parent="1" source="agent" target="new" value="UC1 · Звонит и предлагает условия" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.65;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
@@ -91,7 +91,7 @@
             <mxPoint x="-73.25" y="0.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="site-cc" edge="1" parent="1" source="site" target="cc" value="UC1 · Передаёт заявку&lt;br&gt;с ФИО и телефоном&lt;br&gt;HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+        <mxCell id="site-cc" edge="1" parent="1" source="site" target="cc" value="UC1 · Передаёт заявку с ФИО, телефоном&lt;br&gt;и ключом идемпотентности по HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="sms-tel" edge="1" parent="1" source="sms" target="tel" value="Передаёт СМС&lt;br&gt;для доставки" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
@@ -111,13 +111,13 @@
             <mxPoint x="-21.0" y="177.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="cc-delphi" edge="1" parent="1" source="cc" target="delphi" value="UC1 · Передаёт обращение и условия" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+        <mxCell id="cc-bridge" edge="1" parent="1" source="cc" target="bridge" value="UC1 · Передаёт номер обращения,&lt;br&gt;данные клиента и условия&lt;br&gt;через API по HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.85;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="1990" y="515" />
-              <mxPoint x="2415" y="515" />
+              <mxPoint x="2112.5" y="515" />
             </Array>
-            <mxPoint x="-162.5" y="0.0" as="offset" />
+            <mxPoint x="0" y="136.25" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="branch-delphi" edge="1" parent="1" source="branch" target="delphi" value="UC1 · Отмечает идентификацию&lt;br&gt;и уточняет реквизиты" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.8;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
@@ -151,7 +151,7 @@
             <mxPoint x="50.0" y="-90.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="web-api" edge="1" parent="1" source="web" target="api" value="UC2, UC3 · Читает&lt;br&gt;ставки и счета,&lt;br&gt;передаёт заявку&lt;br&gt;и код по HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+        <mxCell id="web-api" edge="1" parent="1" source="web" target="api" value="UC2, UC3 · Читает&lt;br&gt;ставки и счета,&lt;br&gt;передаёт заявку,&lt;br&gt;ключ и код&lt;br&gt;по HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="api-store" edge="1" parent="1" source="api" target="store" value="UC2-UC4 · Обновляет&lt;br&gt;копии, ведёт заявки" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
@@ -177,7 +177,7 @@
             <mxPoint x="30.0" y="-0.2" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="bridge-oracle" edge="1" parent="1" source="bridge" target="oracle" value="UC2-UC4 · Записывает заявки,&lt;br&gt;читает изменения через PL-SQL" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+        <mxCell id="bridge-oracle" edge="1" parent="1" source="bridge" target="oracle" value="UC1-UC5 · Через PL-SQL&lt;br&gt;регистрирует заявки, читает&lt;br&gt;изменения и события СМС" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="delphi-oracle" edge="1" parent="1" source="delphi" target="oracle" value="UC1, UC4, UC5 · Ведёт&lt;br&gt;ставки, заявки и счета&lt;br&gt;через PL-SQL" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.32;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
@@ -208,12 +208,14 @@
             <mxPoint x="20.4" y="150.0" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="delphi-sms" edge="1" parent="1" source="delphi" target="sms" value="UC5 · Отправляет уведомления о подтверждении&lt;br&gt;ставки и об открытии депозита" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+        <mxCell id="bridge-sms" edge="1" parent="1" source="bridge" target="sms" value="UC5 · СМС о ставке и открытии&lt;br&gt;с повтором при сбое" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.08;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="2500" y="1490" />
+              <mxPoint x="1843" y="1105" />
+              <mxPoint x="1730" y="1105" />
+              <mxPoint x="1730" y="1490" />
             </Array>
-            <mxPoint x="-217.5" y="0.0" as="offset" />
+            <mxPoint x="0" y="159" as="offset" />
           </mxGeometry>
         </mxCell>
       </root>

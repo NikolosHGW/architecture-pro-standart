@@ -166,7 +166,7 @@
         <mxCell id="team3" value="Интеграции АБС" style="html=1;whiteSpace=wrap;verticalAlign=middle;fontFamily=Arial;strokeColor=none;rounded=0;fontSize=19;fillColor=#E6EDF5;fontColor=#163553;align=left;spacingLeft=17;" vertex="1" parent="1">
           <mxGeometry x="40" y="566" width="297" height="106" as="geometry" />
         </mxCell>
-        <mxCell id="T9" value="&lt;div style=&quot;font-size:19px&quot;&gt;T9&lt;/div&gt;&lt;div style=&quot;margin:3px 0;font-size:17px&quot;&gt;Настроить обмен&lt;br&gt;с Kafka&lt;/div&gt;&lt;div style=&quot;font-size:15px&quot;&gt;После T1, T2, T3&lt;/div&gt;" style="html=1;whiteSpace=wrap;verticalAlign=middle;fontFamily=Arial;strokeColor=none;rounded=0;fontSize=18;fillColor=#D8E9FC;fontColor=#103D78;align=center;" vertex="1" parent="1">
+        <mxCell id="T9" value="&lt;div style=&quot;font-size:19px&quot;&gt;T9&lt;/div&gt;&lt;div style=&quot;margin:3px 0;font-size:17px&quot;&gt;Подключить Kafka&lt;br&gt;и кол-центр&lt;/div&gt;&lt;div style=&quot;font-size:15px&quot;&gt;После T1, T2, T3&lt;/div&gt;" style="html=1;whiteSpace=wrap;verticalAlign=middle;fontFamily=Arial;strokeColor=none;rounded=0;fontSize=18;fillColor=#D8E9FC;fontColor=#103D78;align=center;" vertex="1" parent="1">
           <mxGeometry x="740" y="566" width="197" height="106" as="geometry" />
         </mxCell>
         <mxCell id="T19" value="&lt;div style=&quot;font-size:19px&quot;&gt;T19&lt;/div&gt;&lt;div style=&quot;margin:3px 0;font-size:17px&quot;&gt;Передавать результат&lt;/div&gt;&lt;div style=&quot;font-size:15px&quot;&gt;После T17&lt;/div&gt;" style="html=1;whiteSpace=wrap;verticalAlign=middle;fontFamily=Arial;strokeColor=none;rounded=0;fontSize=18;fillColor=#CDEEE7;fontColor=#075650;align=center;" vertex="1" parent="1">

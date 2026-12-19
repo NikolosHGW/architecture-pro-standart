@@ -175,6 +175,24 @@
         <mxCell id="cell-7-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=14;spacing=5;fillColor=#FFFFFF;strokeColor=#AAB9CD;fontColor=#8491A3;" value="" vertex="1">
           <mxGeometry height="86" width="195" x="1305" y="777" as="geometry" />
         </mxCell>
+        <mxCell id="digital-channels" parent="1" style="html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=17;fontStyle=1;fillColor=#163A72;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="Действующие цифровые каналы (AS-IS)" vertex="1">
+          <mxGeometry height="48" width="1460" x="40" y="903" as="geometry" />
+        </mxCell>
+        <mxCell id="site" parent="1" style="html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=1;fillColor=#2459B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="Сайт банка" vertex="1">
+          <mxGeometry height="55" width="290" x="40" y="951" as="geometry" />
+        </mxCell>
+        <mxCell id="site-capabilities" parent="1" style="html=1;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Публикация маркетинговой информации о продуктах банка." vertex="1">
+          <mxGeometry height="55" width="1170" x="330" y="951" as="geometry" />
+        </mxCell>
+        <mxCell id="ib" parent="1" style="html=1;align=center;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontStyle=1;fillColor=#2459B4;strokeColor=#FFFFFF;fontColor=#FFFFFF;" value="Интернет-банк" vertex="1">
+          <mxGeometry height="55" width="290" x="40" y="1006" as="geometry" />
+        </mxCell>
+        <mxCell id="ib-capabilities" parent="1" style="html=1;align=left;spacingLeft=16;verticalAlign=middle;fontFamily=Arial;fontSize=15;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Проведение платежей и открытие текущих счетов через прямой доступ к БД АБС." vertex="1">
+          <mxGeometry height="55" width="1170" x="330" y="1006" as="geometry" />
+        </mxCell>
+        <mxCell id="scope" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=15;fontColor=#475569;" value="Матрица выше охватывает шесть бизнес-возможностей. Сайт и интернет-банк показаны отдельно, поскольку для них в матрице нет отдельных столбцов." vertex="1">
+          <mxGeometry height="45" width="1460" x="40" y="1070" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
