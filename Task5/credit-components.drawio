@@ -1,0 +1,195 @@
+<mxfile host="app.diagrams.net">
+  <diagram id="standart-credit-components" name="C4 Level 3 - Компоненты кредитного приложения">
+    <mxGraphModel dx="3920" dy="1930" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="3920" pageHeight="1930" math="0" shadow="0" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Банк &quot;Стандарт&quot;   /   Заявка на кредит онлайн   /   C4 Level 3 - Компоненты кредитного приложения" style="text;html=1;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=30;fontColor=#163553;" vertex="1" parent="1">
+          <mxGeometry x="45" y="25" width="3830" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="ib" value="[Software System]   Интернет-банк" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=3;dashed=1;dashPattern=6 4;strokeWidth=2;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=20;spacingTop=14;fontSize=21;fontColor=#163553;strokeColor=#163553;fillColor=#F5F8FC;" vertex="1" parent="1">
+          <mxGeometry x="480" y="125" width="1370" height="1710" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="[Container]   Кредитное приложение   /   Java Spring Boot" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=3;dashed=1;dashPattern=6 4;strokeWidth=2;container=1;collapsible=0;align=left;verticalAlign=top;spacingLeft=20;spacingTop=14;fontSize=21;align=right;spacingRight=24;fontColor=#15529B;strokeColor=#15529B;fillColor=#EAF3FF;" vertex="1" parent="ib">
+          <mxGeometry x="55" y="345" width="1260" height="1040" as="geometry" />
+        </mxCell>
+        <mxCell id="mono" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Монолит интернет-банка&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;ASP.NET MVC 4.5 / .NET Framework 4.5&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Вход и действующая сессия&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#EDF2F8;strokeColor=#8DA4BB;fontColor=#163553;" vertex="1" parent="ib">
+          <mxGeometry x="800" y="99" width="400" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="react" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Раздел &quot;Кредиты&quot;&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;React.js&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Каталог, анкета и ввод кода&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#EDF2F8;strokeColor=#8DA4BB;fontColor=#163553;" vertex="1" parent="ib">
+          <mxGeometry x="190" y="99" width="360" height="152" as="geometry" />
+        </mxCell>
+        <mxCell id="db" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Кредитная база&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;MS SQL&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Заявки, статусы, каталог, счета,&lt;br&gt;предложения и очередь отправки&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=14;strokeWidth=2;fillColor=#EDF2F8;strokeColor=#8DA4BB;fontColor=#163553;" vertex="1" parent="ib">
+          <mxGeometry x="190" y="1459" width="360" height="192" as="geometry" />
+        </mxCell>
+        <mxCell id="api" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Component]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;API сайта и интернет-банка&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Проверяет доступ, разделяет общие&lt;br&gt;и персональные данные&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#15529B;strokeColor=#15529B;fontColor=#FFFFFF;" vertex="1" parent="app">
+          <mxGeometry x="135" y="103" width="360" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="check" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Component]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Предварительная оценка&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Запрашивает решение для сайта&lt;br&gt;и возвращает его в том же запросе&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#15529B;strokeColor=#15529B;fontColor=#FFFFFF;" vertex="1" parent="app">
+          <mxGeometry x="765" y="103" width="360" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="req" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Component]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Заявки и статусы&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Регистрирует заявку, проверяет код,&lt;br&gt;отправляет уведомления&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#15529B;strokeColor=#15529B;fontColor=#FFFFFF;" vertex="1" parent="app">
+          <mxGeometry x="135" y="468" width="360" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="exchange" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Component]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Обмен через Kafka&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Передаёт заявки, принимает статусы&lt;br&gt;и обновления, исключает повторы&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#15529B;strokeColor=#15529B;fontColor=#FFFFFF;" vertex="1" parent="app">
+          <mxGeometry x="765" y="468" width="360" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="offers" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Component]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Каталог и предложения&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Проверяет срок и версию,&lt;br&gt;выбирает счета клиента&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#15529B;strokeColor=#15529B;fontColor=#FFFFFF;" vertex="1" parent="app">
+          <mxGeometry x="765" y="808" width="360" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="site" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Сайт банка&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;PHP / React.js&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Анкета и результат оценки&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#EDF2F8;strokeColor=#8DA4BB;fontColor=#163553;" vertex="1" parent="1">
+          <mxGeometry x="55" y="573" width="330" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="sms" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;СМС-шлюз&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Действующий шлюз&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Доставка через оператора связи&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#EDF2F8;strokeColor=#8DA4BB;fontColor=#163553;" vertex="1" parent="1">
+          <mxGeometry x="55" y="938" width="330" height="164" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Container]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Обмен сообщениями&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Apache Kafka&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Заявки, статусы, счета,&lt;br&gt;предложения и выдача&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#FFF1D2;strokeColor=#C88928;fontColor=#6C4113;" vertex="1" parent="1">
+          <mxGeometry x="2080" y="905" width="320" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="cam" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Кредитный конвейер&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Camunda / Java / Oracle&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Условия кредитов, рассмотрение&lt;br&gt;заявок и окончательное решение&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#09655F;strokeColor=#09655F;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="2740" y="905" width="380" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="abs" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;АБС&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Delphi / Oracle / PL-SQL&lt;br&gt;Интеграция на Java Spring Boot&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Идентификация, оформление&lt;br&gt;и зачисление средств&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#09655F;strokeColor=#09655F;fontColor=#FFFFFF;" vertex="1" parent="1">
+          <mxGeometry x="2050" y="1525" width="380" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="score" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Кредитный скоринг&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Python / Flask / PostgreSQL&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Оценка клиента по запросу&lt;br&gt;и расчёт вне рабочих часов&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#EDF2F8;strokeColor=#8DA4BB;fontColor=#163553;" vertex="1" parent="1">
+          <mxGeometry x="3485" y="905" width="370" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="bki" value="&lt;div style=&quot;font-size:15px&quot;&gt;[Software System]&lt;/div&gt;&lt;div style=&quot;font-size:20px;margin:5px 0&quot;&gt;Бюро кредитных историй&lt;/div&gt;&lt;div style=&quot;font-size:15px;margin-bottom:5px&quot;&gt;Внешняя система&lt;/div&gt;&lt;div style=&quot;font-size:16px&quot;&gt;Кредитная история клиента&lt;/div&gt;" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=9;strokeWidth=2;fillColor=#EDF2F8;strokeColor=#8DA4BB;fontColor=#163553;" vertex="1" parent="1">
+          <mxGeometry x="3495" y="575" width="350" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mono-react-20" edge="1" parent="1" source="mono" target="react" value="UC4 · Открывает раздел&lt;br&gt;в сессии клиента" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="react-api-21" edge="1" parent="1" source="react" target="api" value="UC4, UC5 · Выбирает кредит,&lt;br&gt;передаёт заявку и код / HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#15529B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="0.0" y="-55.5" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="site-api-22" edge="1" parent="1" source="site" target="api" value="UC1, UC2&lt;br&gt;Условия,&lt;br&gt;анкета,&lt;br&gt;решение&lt;br&gt;HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#15529B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="72.5" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="api-check-23" edge="1" parent="1" source="api" target="check" value="UC2 · Запрашивает&lt;br&gt;предварительную оценку" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#15529B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="check-cam-24" edge="1" parent="1" source="check" target="cam" value="UC2 · Синхронно запрашивает предварительное решение по REST / HTTPS" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#15529B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2930" y="655" />
+            </Array>
+            <mxPoint x="-110.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="api-req-25" edge="1" parent="1" source="api" target="req" value="UC1, UC2, UC4, UC5 · Получает условия,&lt;br&gt;передаёт заявку и подтверждение" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="req-sms-26" edge="1" parent="1" source="req" target="sms" value="UC1, UC2,&lt;br&gt;UC5, UC6&lt;br&gt;Код, визит&lt;br&gt;и статус" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="74.5" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="req-exchange-27" edge="1" parent="1" source="req" target="exchange" value="UC1, UC2, UC5 · Передаёт&lt;br&gt;сохранённую заявку" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="exchange-req-28" edge="1" parent="1" source="exchange" target="req" value="UC6 · Обновляет статус" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="req-db-29" edge="1" parent="1" source="req" target="db" value="UC1-UC6 · Сохраняет заявку,&lt;br&gt;статус и запись на отправку" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-20.0" y="-23.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="req-offers-30" edge="1" parent="1" source="req" target="offers" value="UC1, UC2, UC4, UC5 · Условия,&lt;br&gt;предложение и счета" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.9;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="994" y="1360" />
+            </Array>
+            <mxPoint x="129.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="exchange-offers-31" edge="1" parent="1" source="exchange" target="offers" value="UC4, UC5, UC7 · Обновляет продукты,&lt;br&gt;счета и предложения" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="offers-db-32" edge="1" parent="1" source="offers" target="db" value="UC4, UC5, UC7 · Читает и обновляет&lt;br&gt;локальные данные" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#47647E;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1480" y="1680" />
+            </Array>
+            <mxPoint x="-119.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="exchange-kafka-33" edge="1" parent="1" source="exchange" target="kafka" value="UC1, UC2, UC5&lt;br&gt;Заявки" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.32173913043;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kafka-exchange-34" edge="1" parent="1" source="kafka" target="exchange" value="UC4-UC7 · Счета,&lt;br&gt;условия, статусы&lt;br&gt;и предложения" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.67826086957;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="95.0" y="-0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="kafka-cam-35" edge="1" parent="1" source="kafka" target="cam" value="UC1-UC3, UC5, UC6 · Заявки,&lt;br&gt;идентификация и итог зачисления" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.28;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.28;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cam-kafka-36" edge="1" parent="1" source="cam" target="kafka" value="UC1-UC4, UC6, UC7 · Карточки,&lt;br&gt;условия, предложения, статусы&lt;br&gt;и поручения на выдачу" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0;exitY=0.72;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.72;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kafka-abs-37" edge="1" parent="1" source="kafka" target="abs" value="UC1-UC3, UC6 · Заявки сайта&lt;br&gt;и поручения на выдачу" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.2;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.24736842105;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-94.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="abs-kafka-38" edge="1" parent="1" source="abs" target="kafka" value="UC3, UC5, UC6 · Счета,&lt;br&gt;идентификация и выдача" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#09655F;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.75263157895;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.8;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="49.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cam-abs-39" edge="1" parent="1" source="cam" target="abs" value="UC6 · Решения по заявкам&lt;br&gt;отделений через БД раз в сутки" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#97550B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.18;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=1;entryY=0.24;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2808.4" y="1570.6" />
+            </Array>
+            <mxPoint x="-0.4" y="-192.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="abs-cam-40" edge="1" parent="1" source="abs" target="cam" value="UC3 · Новые заявки отделений&lt;br&gt;через БД раз в сутки" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#97550B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.76;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.82;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="3051.6" y="1669.4" />
+            </Array>
+            <mxPoint x="44.0" y="-179.4" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="cam-score-41" edge="1" parent="1" source="cam" target="score" value="UC2, UC5-UC7 · REST&lt;br&gt;Оценка, упрощённая проверка&lt;br&gt;и расчёт вне рабочих часов" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#15529B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.25;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="cam-score-42" edge="1" parent="1" source="cam" target="score" value="Номера платежей по договору&lt;br&gt;через БД раз в сутки" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#97550B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=1;exitY=0.75;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="abs-score-43" edge="1" parent="1" source="abs" target="score" value="Данные клиентов и платежей через БД раз в сутки" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#97550B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2240" y="1810" />
+              <mxPoint x="3670" y="1810" />
+            </Array>
+            <mxPoint x="-305.0" y="0.0" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="score-bki-44" edge="1" parent="1" source="score" target="bki" value="UC2, UC6 · Запрашивает историю онлайн&lt;br&gt;через REST API" style="edgeStyle=none;rounded=0;html=1;endArrow=block;endFill=1;endSize=9;strokeColor=#15529B;strokeWidth=2;fontSize=16;fontFamily=Arial;fontColor=#163553;labelBackgroundColor=#FFFFFF;align=center;verticalAlign=middle;exitX=0.5;exitY=0;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;entryPerimeter=0;">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend0" value="REST / HTTPS" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;strokeColor=none;fontColor=#FFFFFF;fillColor=#15529B;" vertex="1" parent="1">
+          <mxGeometry x="2790" y="262" width="220" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="legend1" value="Обмен через Kafka" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;strokeColor=none;fontColor=#FFFFFF;fillColor=#09655F;" vertex="1" parent="1">
+          <mxGeometry x="3028" y="262" width="270" height="42" as="geometry" />
+        </mxCell>
+        <mxCell id="legend2" value="Через БД раз в сутки" style="html=1;fontFamily=Arial;fontSize=17;whiteSpace=wrap;align=center;verticalAlign=middle;rounded=1;arcSize=12;strokeColor=none;fontColor=#FFFFFF;fillColor=#97550B;" vertex="1" parent="1">
+          <mxGeometry x="3316" y="262" width="285" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
